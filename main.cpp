@@ -42,7 +42,7 @@ float obtenerNotaValida(const string& mensaje) {
 }
 
 int main() {
-    int opcion;
+    int opcion;// Menu interactivo
     
     do {
         cout << "\n========================================\n";
