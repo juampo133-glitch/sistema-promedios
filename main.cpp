@@ -82,7 +82,7 @@ int main() {
             
         } else if (opcion == 2) {
             cout << "\n========================================\n";
-            cout << "    Saliendo del sistema. ¡Hasta pronto!\n";
+            cout << "    Saliendo del sistema de promedios. ¡Hasta pronto!\n";
             cout << "========================================\n";
         } else {
             cout << "\n[Error] Opcion no valida. Intente nuevamente.\n";
