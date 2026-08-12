@@ -59,7 +59,7 @@ int main() {
         }
 
         float promedio = sumaNotas / numNotas;
-        cout << "\n-> El promedio de " << nombreMateria << " es: " << promedio << "\n";
+        cout << "\n-> Estudiante: " << nombreEstudiante << " | Materia: " << nombreMateria << " | Promedio: " << promedio << "\n";
     }
     
     cout << "\n========================================\n";
