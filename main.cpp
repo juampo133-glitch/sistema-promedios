@@ -31,6 +31,7 @@ float obtenerNotaValida(const string& mensaje) {
     }
 }
 
+// Modulo de registro de estudiantes para reportes
 int main() {
     string nombreEstudiante;
     cout << "Ingrese el nombre del estudiante: ";
